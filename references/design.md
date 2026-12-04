@@ -1,0 +1,106 @@
+# Design and art direction
+
+Build from the person's task, the actual material and the product's identity. Let
+those determine the composition before choosing a visual style.
+
+[Material](#start-with-the-material) · [References](#translate-a-reference) ·
+[Refinement](#repair-the-relationship) · [Direction](#resolve-a-direction) ·
+[Product media](#compose-product-media)
+
+## Start with the material
+
+Establish the answer, next action, useful supporting facts and available assets.
+Use real names, prices, images, conditions and long strings in the first meaningful
+composition. Empty demo slots do not require subtitles, badges or explanatory copy.
+Keep implementation notes outside the interface unless they help its reader decide.
+
+Separate settled choices from open ones. A new route can use the existing logo,
+type and palette while changing its arrangement. Resolve identity elements
+individually: keep, refresh, replace or omit from this surface. A typography repair
+does not implicitly reopen the logo. [GDS content design](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/understand-content-design/)
+and [Fatih Aydost's identity method](https://github.com/fatihaydost/brand-identity-skill/blob/3ba008e57b9363cf2a9117303237f951a7c1ef00/skills/brand-identity/SKILL.md)
+provide useful starting questions.
+
+State the visual premise through a relationship: a collection's scale and variety,
+a sequence of preparation, an unusually direct comparison, or an argument with
+evidence beside it. Words such as “premium”, “editorial” or “technical” do not
+settle a layout. Carry the premise into ordinary content, controls and compact
+views. [Dan Mall's art-direction essay](https://alistapart.com/article/art-direction-and-design/)
+explains why the subject should shape the page.
+
+## Translate a reference
+
+Read a reference for what it makes understandable:
+
+1. Identify the screen's job and first useful answer or action.
+2. Describe its relationships: reading order, alignment, density, image scale,
+   grouping and the contrast between primary and supporting material.
+3. Choose what transfers to the new material. Retain the product's own content,
+   components, accessibility and identity constraints.
+4. Recompose with actual content, then look at the complete task and its compact
+   arrangement. A screenshot supplies visual evidence; it cannot establish saving,
+   permissions, validation or navigation behavior.
+
+For an AI-assisted correction, use [AI workflows](ai-workflows.md). Keep source
+links beside the decisions they informed so another agent can inspect the original.
+
+## Repair the relationship
+
+| Visible problem | Useful intervention |
+| --- | --- |
+| A polished opening leads into unrelated feature cards | Rebuild the sequence around the material's evidence, comparison and action. |
+| Every title, badge and control competes | Establish the first answer; subordinate supporting material with position, weight, contrast and spacing together. |
+| Several frames surround the same object | Keep its meaningful boundary; use spacing and alignment inside it. |
+| A direction exists only in the display font | Revisit imagery, proportions, color roles and ordinary states as one composition. |
+| Tiny text occupies generous cards | Reallocate space to readable text before adding more padding. |
+| Every section looks alike | Change form where the reader's job changes; retain repetition for comparable records. |
+
+Remove layers that repeat the same message. An eyebrow may identify a collection
+or status; one that restates the title adds work. Nested surfaces can represent
+independent objects, so judge their meaning before removing their boundaries.
+Keep useful density in operational screens. Novelty, asymmetry and absence of
+cards are not goals in themselves.
+
+One deliberate contrast can carry character: close against open, small against
+large, photographic against diagrammatic, flat against dimensional. Give it a
+reason in the subject and enough ordinary structure to read against.
+[Rauno Freiberg's contrasting aesthetics](https://rauno.me/craft/contrasting-aesthetics)
+offers examples. Familiar controls can remain predictable within expressive work.
+
+## Resolve a direction
+
+Name the consequential uncertainty—reading order, simultaneous comparison,
+density, disclosure or interaction model. Vary that choice with facts and
+constraints held steady. An agenda against a time grid investigates structure;
+recoloring the same grid investigates finish. Finish plausible alternatives
+equally and stop when the decision is resolved; there is no required variant count.
+
+Carry the chosen composition through its action and supported outcome. Use the
+content or state most likely to expose a weak direction: a long title, failed
+submission, filtered collection or wrapped control. Keep the same useful
+relationships in [adaptive layouts](layout.md) and [interaction states](interaction.md).
+
+For a repeated defect, find the responsible component, text role or layout owner.
+Repair one representative and a meaningfully different consumer before spreading
+the change. Shared tokens should express shared needs; local art direction can
+remain local. [Components](components.md) owns reuse and migration.
+
+## Compose product media
+
+Give each image a job. A close detail explains one control; a wider view locates
+it; paired surfaces can show a setting and its consequence. Use actual captures
+when claiming existing functionality. Clearly illustrative scenes may simplify
+incidental records, but the decisive action and result must remain legible.
+
+Compose at the destination's displayed size. Keep essential meaning strongest,
+enough product anatomy for recognition, and incidental chrome quiet. Crop
+continuation rather than the result. At narrow sizes, bring the decisive object
+forward or rearrange related surfaces instead of shrinking everything together.
+[Stageshow's framing](https://github.com/benjitaylor/skills/blob/802057409787133703c56001080169e347305572/stageshow/references/framing.md)
+and [product studies](https://github.com/benjitaylor/skills/blob/802057409787133703c56001080169e347305572/stageshow/references/products.md)
+show these relationships.
+
+For a sequence, define trigger, stable frame, consequence and readable settled
+result. Derive dependent values from the same scene data. Retain a meaningful
+static view and use [motion](motion.md) for continuity. A staged illustration
+does not justify delaying a real application's outcome to match its choreography.
