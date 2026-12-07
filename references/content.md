@@ -8,7 +8,7 @@ Start with the content owner: product brief, structured data, approved copy, tra
 
 Keep information where it changes a decision. Price needs its billing period and material conditions; a capacity needs its unit and scope. Optional explanation can move into a clearly named disclosure. Eligibility, destructive consequences and other decisive facts should remain visible when the person needs them.
 
-Keep engineering instructions and design rationale in working context. A requirement to preserve file bytes does not automatically create an “Integrity guaranteed” badge. Invent no numbers, endorsements, promises or status claims to make a composition feel complete.
+Keep engineering instructions and design rationale in working context. Explain a verified technical fact when it changes the person's choice: local processing can matter before uploading a private file; a framework name usually does not help complete that task. A requirement to preserve file bytes does not automatically create an “Integrity guaranteed” badge. Invent no numbers, endorsements, promises or status claims to make a composition feel complete.
 
 ## Remove repetition without losing meaning
 
@@ -37,6 +37,8 @@ Remove empty assurance and unsupported precision. Preserve warmth, humor and aut
 ## Write the actual state
 
 Distinguish missing content, failed retrieval, unfinished work and confirmed completion. Choose message scope from the affected operation; one regional failure rarely needs the same apology repeated across every widget.
+
+For a badge or indicator, identify its domain meaning and source of truth. “Live” needs a real live condition; “Verified” needs a defined verification. Persistent labels such as “Draft”, “Read only” or a confidentiality classification can remain useful while their state holds. Omit a label when it only supplies atmosphere or repeats an obvious condition. Use the [contribution review](design.md#review-what-each-layer-contributes) to judge its value and [motion](motion.md) for any animated signal.
 
 | State | Content to retain |
 | --- | --- |

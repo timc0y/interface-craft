@@ -14,11 +14,11 @@ Sources: [Contra Frontier Design Benchmark](https://contralabs.com/research/fron
 
 Use one bounded exploration pass when a consequential choice remains open and AI-generated alternatives keep repeating the same structure. Supply the actual task, content, constraints, settled choices and previous proposals. Keep the existing viable direction in the comparison and request materially different candidates, including a plausible unconventional option. Choose the number needed to explore the unresolved relationship; there is no fixed variant count.
 
-Use verbalized sampling: ask for each candidate with an estimated probability of that response in the wider space of possible answers. Treat these numbers as uncalibrated, generated estimates, not evidence of correctness, usability or likely success. Do not force tiny probability thresholds or rank candidates by rarity.
+Use verbalized sampling: ask for each candidate with an estimated probability of that response in the wider space of possible answers. Treat these numbers as uncalibrated, generated estimates, not evidence of correctness, usability or likely success. Do not force tiny probability thresholds or rank candidates by rarity. Keep these working estimates out of product claims and confidence badges.
 
-After generation, remove duplicates and constraint violations. Compare the remaining options through [Resolve a direction](design.md#resolve-a-direction), judging task completion, clarity, accessibility and fit with existing components. Make the choice and continue through its actual content and states. Keep the existing direction if none improves it, and stop when the choice is resolved. Routine corrections and settled decisions do not need this pass.
+After generation, remove duplicates and constraint violations. Compare the remaining options through [Resolve a direction](design.md#resolve-a-direction), using its task criteria and contribution review. Make the choice and continue through its actual content and states. Keep the existing direction if none improves it, and stop when the choice is resolved. Routine corrections and settled decisions do not need this pass.
 
-Source: [Verbalized Sampling](https://arxiv.org/html/2510.01171v1), a prompting method studied on creative writing and other language tasks. Its diversity results do not establish usability gains for interface design.
+Source: [Verbalized Sampling, v1](https://arxiv.org/html/2510.01171v1), a prompting method studied on creative writing and other language tasks; introduced here through [George Nurijanian's post](https://x.com/nurijanian/status/2064318697431560232). The paper's diversity results do not establish usability gains for interface design, and the post's interpretation is not an additional empirical result.
 
 ## Use references for a specific relationship
 
@@ -42,7 +42,7 @@ For example:
 
 Add literal text, text bounds, palette, or an available asset only when it resolves uncertainty. Verify OCR and sampled values before treating them as exact. Annotate the affected region; a misplaced child may require a parent layout change. Use a before/after sketch when the intended spatial relationship is hard to express.
 
-Compare the correction in equivalent content, viewport, theme, font, and state. Follow the affected action when behavior changed. Fix the responsible owner before adding further cosmetic compensations.
+Compare the correction in equivalent content, viewport, theme, font, and state. Use the ordinary [contribution review](design.md#review-what-each-layer-contributes) to catch redundant framing, unsupported states and builder-facing copy. Follow the affected action when behavior changed. Fix the responsible owner before adding further cosmetic compensations.
 
 Sources: [WidgetGen](https://arxiv.org/html/2608.12611v1) studies selective grounding for static widgets; [designer-feedback research](https://arxiv.org/html/2509.16779v2) studies trained models and localized feedback. Those research settings do not establish prompt-only gains in complete product tasks.
 

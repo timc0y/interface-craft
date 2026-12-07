@@ -6,6 +6,8 @@ Reuse meaning and behavior alongside appearance. Start with the existing renderi
 
 Find the strongest existing candidate and inspect its actual consumers, including a materially different one. Compare purpose, semantic element, values and events, form participation, loading/error behavior, keyboard interaction, focus, content, themes, and integration boundaries.
 
+Start with the adopted library's components, supported composition, variants and presets before adding custom styling or rebuilding a control. For light brand adaptation, use the theme's colour and type roles while retaining its coherent spacing, geometry and states. Extend only for an observed task or identity need; when choosing a new library, inspect a representative surface before expanding the system.
+
 An action menu and a form select can look alike while serving different tasks. A table containing controls and a keyboard-managed grid also have different contracts. Adding a role does not implement navigation or editing behavior.
 
 | Decision | Use it when |
@@ -31,7 +33,7 @@ Source: [React portals](https://react.dev/reference/react-dom/createPortal).
 
 ## Use optional anatomy deliberately
 
-A component's title, description, badge, and footer are available parts. Include them when the content has a job. Let absence remove its spacing and chrome; avoid inventing reassurance or adding a new mode solely to hide filler.
+A component's title, description, badge, and footer are available parts. Include them when the content has a job; a library example is not a requirement to fill every slot. Let absence remove its spacing and chrome; avoid inventing reassurance or adding a new mode solely to hide filler. Use [Design's contribution review](design.md#review-what-each-layer-contributes) for boundaries and [Content](content.md#write-the-actual-state) for badge meaning.
 
 Keep visible descriptions separate from accessible-name and description requirements. When omitting optional copy, follow the primitive's supported API and maintain valid IDs and a meaningful name. Keep essential consequences, errors, and recovery discoverable.
 

@@ -12,9 +12,9 @@ Build around the person's task, real content, and the product's character. Use t
 1. **Understand the surface.** Identify who uses it, what they need to do, the content and states involved, and the existing design and implementation owners. Preserve working behavior and meaningful content.
 2. **Choose the composition.** Establish the main action or reading path, useful grouping, density, and relationships between text, controls, and media. Use references to resolve a specific question. Carry their source links and relevant context into the decision.
 3. **Resolve the interaction.** Make navigation, drafts, selection, pending work, completion, and recovery coherent. Keep the same task usable as content, available space, or input mode changes.
-4. **Refine the result.** Inspect the actual interface with representative content. Fix the responsible layout, component, or content owner. Explain consequential choices and any remaining uncertainty briefly.
+4. **Refine the result.** Inspect the actual interface with representative content. [Review what each layer contributes](references/design.md#review-what-each-layer-contributes), then fix the responsible layout, component, or content owner. Explain consequential choices and any remaining uncertainty briefly.
 
-For a small change, work directly at its owner. Compare alternatives when a consequential choice remains unresolved. Treat platform requirements, product constraints, and aesthetic preferences according to their different roles; a source's preferred style does not become a universal rule.
+For a small change, work directly at its owner. Compare alternatives when a consequential choice remains unresolved; use [bounded AI exploration](references/ai-workflows.md#explore-when-alternatives-converge) if those alternatives converge. Choose for the task and product, then finish the work. Treat platform requirements, product constraints, and aesthetic preferences according to their different roles; a source's preferred style does not become a universal rule.
 
 ## Read by decision
 

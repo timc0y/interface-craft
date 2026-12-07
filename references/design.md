@@ -4,7 +4,7 @@ Build from the person's task, the actual material and the product's identity. Le
 those determine the composition before choosing a visual style.
 
 [Material](#start-with-the-material) · [References](#translate-a-reference) ·
-[Refinement](#repair-the-relationship) · [Direction](#resolve-a-direction) ·
+[Refinement](#repair-the-relationship) · [Review](#review-what-each-layer-contributes) · [Direction](#resolve-a-direction) ·
 [Product media](#compose-product-media)
 
 ## Start with the material
@@ -55,17 +55,40 @@ links beside the decisions they informed so another agent can inspect the origin
 | Tiny text occupies generous cards | Reallocate space to readable text before adding more padding. |
 | Every section looks alike | Change form where the reader's job changes; retain repetition for comparable records. |
 
-Remove layers that repeat the same message. An eyebrow may identify a collection
-or status; one that restates the title adds work. Nested surfaces can represent
-independent objects, so judge their meaning before removing their boundaries.
-Keep useful density in operational screens. Novelty, asymmetry and absence of
-cards are not goals in themselves.
-
 One deliberate contrast can carry character: close against open, small against
 large, photographic against diagrammatic, flat against dimensional. Give it a
 reason in the subject and enough ordinary structure to read against.
 [Rauno Freiberg's contrasting aesthetics](https://rauno.me/craft/contrasting-aesthetics)
 offers examples. Familiar controls can remain predictable within expressive work.
+
+## Review what each layer contributes
+
+Use these questions during ordinary refinement, including on an established
+design. Review the complete region before deleting an isolated element.
+
+| Question | What to establish |
+| --- | --- |
+| Contribution | What does this help the person understand, recognize, do or feel? Include useful product character. |
+| Redundancy | Does another heading, icon, fill, border or spacing relationship already communicate the same thing? |
+| Truth | What actual fact or state supports this claim or indicator? Under what conditions would it change? |
+| Audience | Does it answer the person's question, or narrate the brief and implementation to the builder? |
+| Removal | Would removing it improve clarity while preserving meaning, access and character? |
+
+Keep a boundary when it identifies an independent object, action scope or useful
+group. Remove repeated framing when alignment and spacing already express that
+relationship. Keep useful density. Colours, fonts, gradients, cards and icons
+need contextual judgment; a different fashionable palette does not itself repair
+the task. Novelty and the absence of cards are not goals.
+
+Apply the details at their owners: [copy and real states](content.md),
+[optional component anatomy](components.md#use-optional-anatomy-deliberately),
+[grouping](layout.md) and [motion](motion.md).
+
+Adapted from [birep's LLM UI smells](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb/3a763f1c06cd710e21c7d5966256ac6ac8809e2c),
+with [the author's context](https://news.ycombinator.com/item?id=50785228).
+This is practitioner guidance for corrective judgment, not evidence of universal
+style defects or their causes. The [source directory](sources.md) retains the
+shared post and reading context.
 
 ## Resolve a direction
 
@@ -77,6 +100,10 @@ equally and stop when the decision is resolved; there is no required variant cou
 
 If AI-generated alternatives keep repeating the same structure while that choice
 remains open, use the bounded [exploration method](ai-workflows.md#explore-when-alternatives-converge).
+
+Select for task completion, clarity, accessibility, product character and the
+existing system. Apply the [same contribution review](#review-what-each-layer-contributes)
+to each viable option; an unusual answer earns no preference merely for being unusual.
 
 Carry the chosen composition through its action and supported outcome. Use the
 content or state most likely to expose a weak direction: a long title, failed

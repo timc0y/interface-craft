@@ -1,6 +1,7 @@
 # Motion and continuity
 
-Use motion to explain response, identity or change. Choose its amount from the
+Use motion to explain response, identity or change, including deliberate brand
+expression where it serves the experience. Choose its amount from the
 interaction's frequency, the product's character and the person's preferences.
 
 [Anchors](#choose-what-stays-stable) · [Gestures](#make-direct-manipulation-continuous) ·
@@ -12,6 +13,12 @@ interaction's frequency, the product's character and the person's preferences.
 Before choosing an effect, name the object, trigger, destination and anchor.
 Selection, focus, hover, activation and saved state remain separate meanings.
 A moving highlight does not supply keyboard navigation or authorize a gap click.
+
+An animated status must represent a real condition or operation. A pulsing dot
+does not establish that data is live, and a decorative sequence must not imply
+measured progress. Define the [actual state](content.md#write-the-actual-state)
+and its end or failure condition before choosing its feedback. Keep brand
+animation recognizable as expression rather than telemetry.
 
 | Change | Useful relationship |
 | --- | --- |
