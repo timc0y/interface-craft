@@ -35,6 +35,8 @@ Source: [React portals](https://react.dev/reference/react-dom/createPortal).
 
 A component's title, description, badge, and footer are available parts. Include them when the content has a job; a library example is not a requirement to fill every slot. Let absence remove its spacing and chrome; avoid inventing reassurance or adding a new mode solely to hide filler. Use [Design's contribution review](design.md#review-what-each-layer-contributes) for boundaries and [Content](content.md#write-the-actual-state) for badge meaning.
 
+Use the adopted icon family and established meanings for functional controls, consistently across equivalent actions. Retain a visible label when a symbol alone would be unclear, and preserve [accessible names](accessibility.md#structure-and-names). Judge emoji and illustration by their editorial or brand purpose; replacing them with library icons does not justify unnecessary decoration.
+
 Keep visible descriptions separate from accessible-name and description requirements. When omitting optional copy, follow the primitive's supported API and maintain valid IDs and a meaningful name. Keep essential consequences, errors, and recovery discoverable.
 
 Sources: [shadcn Card](https://ui.shadcn.com/docs/components/card), [Radix Dialog](https://www.radix-ui.com/primitives/docs/components/dialog).

@@ -32,6 +32,8 @@ Use the product's established voice. An expressive campaign heading can create i
 
 Prefer verbs that name the actual action and nouns that identify the person's object. “Clear filters” differs from “Delete saved search”; “Review policy” is an action and “Reviewed” a state. Noninteractive status tags should not resemble buttons. See [GOV.UK's tag guidance](https://design-system.service.gov.uk/components/tag/).
 
+Keep an unavailable action named for what it will do. When its prerequisite is unclear, provide nearby reachable guidance or a supported recovery path. For example, retain “Import” and explain the required selection. Use the adopted component's behavior, updating a useful count or pending label from actual state. A native [disabled control](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/disabled) cannot receive focus, so do not put the only explanation in a tooltip reached through that control.
+
 Remove empty assurance and unsupported precision. Preserve warmth, humor and authored character when they help the product. Replacing hype with solemn caveats is not a content strategy. Necessary limitations belong beside the choice they affect; routine implementation uncertainty belongs in the handoff.
 
 ## Write the actual state

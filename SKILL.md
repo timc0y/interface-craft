@@ -14,7 +14,7 @@ Build around the person's task, real content, and the product's character. Use t
 3. **Resolve the interaction.** Make navigation, drafts, selection, pending work, completion, and recovery coherent. Keep the same task usable as content, available space, or input mode changes.
 4. **Refine the result.** Inspect the actual interface with representative content. [Review what each layer contributes](references/design.md#review-what-each-layer-contributes), then fix the responsible layout, component, or content owner. Explain consequential choices and any remaining uncertainty briefly.
 
-For a small change, work directly at its owner. Compare alternatives when a consequential choice remains unresolved; use [bounded AI exploration](references/ai-workflows.md#explore-when-alternatives-converge) if those alternatives converge. Choose for the task and product, then finish the work. Treat platform requirements, product constraints, and aesthetic preferences according to their different roles; a source's preferred style does not become a universal rule.
+For a small correction, work directly at its owner. Use [bounded AI exploration](references/ai-workflows.md#explore-when-alternatives-converge) when the user requests materially different directions, or an important open choice keeps yielding the same structure. Keep settled requirements fixed, choose for the task and product, then finish the work. Treat platform requirements, product constraints, and aesthetic preferences according to their different roles; a source's preferred style does not become a universal rule.
 
 ## Read by decision
 

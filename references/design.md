@@ -10,6 +10,10 @@ those determine the composition before choosing a visual style.
 ## Start with the material
 
 Establish the answer, next action, useful supporting facts and available assets.
+Choose the amount of orientation from the entry context: deciding whether to use
+the product, starting unfamiliar work, or continuing a known task. A discovery
+page may need a supported promise and evidence; a returning workspace can lead
+with the work. Direct links and shared tools still need enough context to make sense.
 Use real names, prices, images, conditions and long strings in the first meaningful
 composition. Empty demo slots do not require subtitles, badges or explanatory copy.
 Keep implementation notes outside the interface unless they help its reader decide.
@@ -98,8 +102,11 @@ constraints held steady. An agenda against a time grid investigates structure;
 recoloring the same grid investigates finish. Finish plausible alternatives
 equally and stop when the decision is resolved; there is no required variant count.
 
-If AI-generated alternatives keep repeating the same structure while that choice
-remains open, use the bounded [exploration method](ai-workflows.md#explore-when-alternatives-converge).
+While that choice remains open, use the bounded
+[exploration method](ai-workflows.md#explore-when-alternatives-converge) when the user
+asks for materially different directions or AI-generated alternatives repeat the
+same structure. Keep approved constraints fixed; an incidental choice in the current
+design need not become a constraint. Make ordinary small corrections directly.
 
 Select for task completion, clarity, accessibility, product character and the
 existing system. Apply the [same contribution review](#review-what-each-layer-contributes)
