@@ -10,6 +10,16 @@ Use [Resolve a direction](design.md#resolve-a-direction) for composition and alt
 
 Sources: [Contra Frontier Design Benchmark](https://contralabs.com/research/frontier-design-benchmark), [Design Crit](https://contralabs.com/research/design-crit), [Taste](https://github.com/Leonxlnx/taste-skill), [Hallmark](https://github.com/Nutlope/hallmark). Their preferences and workflows inform judgment; they do not prescribe this product's visual language.
 
+## Explore when alternatives converge
+
+Use one bounded exploration pass when a consequential choice remains open and AI-generated alternatives keep repeating the same structure. Supply the actual task, content, constraints, settled choices and previous proposals. Keep the existing viable direction in the comparison and request materially different candidates, including a plausible unconventional option. Choose the number needed to explore the unresolved relationship; there is no fixed variant count.
+
+Use verbalized sampling: ask for each candidate with an estimated probability of that response in the wider space of possible answers. Treat these numbers as uncalibrated, generated estimates, not evidence of correctness, usability or likely success. Do not force tiny probability thresholds or rank candidates by rarity.
+
+After generation, remove duplicates and constraint violations. Compare the remaining options through [Resolve a direction](design.md#resolve-a-direction), judging task completion, clarity, accessibility and fit with existing components. Make the choice and continue through its actual content and states. Keep the existing direction if none improves it, and stop when the choice is resolved. Routine corrections and settled decisions do not need this pass.
+
+Source: [Verbalized Sampling](https://arxiv.org/html/2510.01171v1), a prompting method studied on creative writing and other language tasks. Its diversity results do not establish usability gains for interface design.
+
 ## Use references for a specific relationship
 
 Use [Translate a reference](design.md#translate-a-reference) to identify what transfers. Supply the source URL, observed screen/state, relevant date or revision, transferable relationship, and target region. Separate observed values from inferred reasons. A still image cannot establish the motion, accessibility, or hidden states of an interaction. Preserve the target product's content and system; source code permission does not automatically grant rights to referenced images or fonts.

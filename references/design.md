@@ -75,6 +75,9 @@ constraints held steady. An agenda against a time grid investigates structure;
 recoloring the same grid investigates finish. Finish plausible alternatives
 equally and stop when the decision is resolved; there is no required variant count.
 
+If AI-generated alternatives keep repeating the same structure while that choice
+remains open, use the bounded [exploration method](ai-workflows.md#explore-when-alternatives-converge).
+
 Carry the chosen composition through its action and supported outcome. Use the
 content or state most likely to expose a weak direction: a long title, failed
 submission, filtered collection or wrapped control. Keep the same useful
